@@ -1,0 +1,14 @@
+s:\Java\RedixSort\bin\Debug\net8.0\RedixSort.exe
+s:\Java\RedixSort\bin\Debug\net8.0\RedixSort.deps.json
+s:\Java\RedixSort\bin\Debug\net8.0\RedixSort.runtimeconfig.json
+s:\Java\RedixSort\bin\Debug\net8.0\RedixSort.dll
+s:\Java\RedixSort\bin\Debug\net8.0\RedixSort.pdb
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.GeneratedMSBuildEditorConfig.editorconfig
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.AssemblyInfoInputs.cache
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.AssemblyInfo.cs
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.csproj.CoreCompileInputs.cache
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.dll
+s:\Java\RedixSort\obj\Debug\net8.0\refint\RedixSort.dll
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.pdb
+s:\Java\RedixSort\obj\Debug\net8.0\RedixSort.genruntimeconfig.cache
+s:\Java\RedixSort\obj\Debug\net8.0\ref\RedixSort.dll
